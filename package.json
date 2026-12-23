@@ -1,0 +1,30 @@
+{
+  "name": "@compliancebanner/mcp",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Compliance Scan MCP server for cookie compliance and WCAG accessibility scans",
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "bin": {
+    "compliancebanner-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "license": "MIT"
+}
