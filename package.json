@@ -1,7 +1,6 @@
 {
   "name": "@compliancebanner/mcp",
   "version": "0.2.0",
-  "private": true,
   "description": "Compliance Scan MCP server for cookie compliance and WCAG accessibility scans",
   "type": "module",
   "engines": {
@@ -26,5 +25,16 @@
     "LICENSE",
     "README.md"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/compliancebanner/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/compliancebanner/mcp/issues"
+  },
+  "homepage": "https://github.com/compliancebanner/mcp#readme",
+  "publishConfig": {
+    "access": "public"
+  }
 }
